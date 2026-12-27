@@ -1,9 +1,8 @@
-# The Cat Who Definitely Didn't Touch the Sofa
+# cat-didnt-touch-sofa-dec27
 
-![Python](https://img.shields.io/badge/python-3.13-blue)
-![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-green)
-![Output](https://img.shields.io/badge/output-1024%C3%971024%20PNG-orange)
+[![make.fun · u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/plm34554a/cat-didnt-touch-sofa-dec27/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/plm34554a/cat-didnt-touch-sofa-dec27/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
 One image, one joke: an orange cat sits primly beside a wrecked teal
 sofa — paws together, huge innocent eyes aimed at the ceiling, a

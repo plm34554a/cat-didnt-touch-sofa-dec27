@@ -18,7 +18,7 @@ import random
 import struct
 import zlib
 
-SS = 2                      # supersampling factor
+SS = 2                      # supersampling factor (2x, then box-downscale)
 W = H = 1024 * SS          # internal canvas
 OUT = 1024
 
